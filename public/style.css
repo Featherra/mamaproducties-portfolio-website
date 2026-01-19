@@ -1,0 +1,1274 @@
+html {
+  scrollbar-width: none;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #000;
+  color: #ffffff;
+  font-family: sans-serif, poppins;
+  margin: 0;
+}
+
+#wrapper {
+  width: 100%;
+}
+#wrapper .header {
+  position: relative;
+}
+#wrapper .header .header-img {
+  position: absolute;
+  top: -10rem;
+  z-index: -1;
+}
+#wrapper .header .header-img img {
+  opacity: 0.34;
+  width: 46rem;
+  height: 46rem;
+  border-radius: 257px;
+  transform: rotate(35deg);
+}
+#wrapper .header #headerContent {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  margin-top: 10%;
+  margin-bottom: 20%;
+  z-index: 2;
+}
+#wrapper .header #headerContent h1 {
+  text-align: center;
+  font-size: 3.1rem;
+  z-index: 1;
+}
+#wrapper .header #headerContent h2 {
+  text-align: center;
+  margin-top: -4%;
+  color: #00E0FF;
+  font-size: 2.8rem;
+  z-index: 3;
+}
+#wrapper #arrowAnimation {
+  display: flex;
+  justify-content: center;
+}
+#wrapper #arrowAnimation #arrow {
+  width: 0.9rem;
+  height: 0.9rem;
+  transform: rotate(45deg);
+  margin-top: 21%;
+  border-bottom: 3px solid #ffffff;
+  border-right: 3px solid #ffffff;
+  position: absolute;
+  animation-name: arrowAnimation;
+  animation-duration: 2s;
+  animation-delay: 0.5s;
+}
+#wrapper #arrowAnimation #line {
+  width: 41.5rem;
+  height: 0.9rem;
+  transform: rotate(90deg);
+  margin-left: 1%;
+  border-bottom: 3px solid #ffffff;
+  position: absolute;
+  animation-name: lineAnimation;
+  animation-duration: 2s;
+  animation-delay: 0.5s;
+}
+#wrapper {
+  /*---------------------------- First ------------------------------------*/
+}
+#wrapper #firstSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 31.25rem;
+  top: 6rem;
+  margin-bottom: 20rem;
+  z-index: 5;
+}
+#wrapper #firstSection img {
+  object-fit: cover;
+  position: absolute;
+}
+#wrapper #firstSection #vrHeadset {
+  width: 12rem;
+  top: 4rem;
+  z-index: 6;
+}
+#wrapper #firstSection #vrHeadset.show {
+  animation: up-down 4s infinite ease-in-out;
+}
+#wrapper #firstSection #hologram {
+  width: 19.8rem;
+  opacity: 0.5;
+  z-index: 4;
+}
+#wrapper #firstSection #observerAR h1 {
+  font-size: 3rem;
+  position: absolute;
+  color: #ffffff;
+  left: 45rem;
+  top: 8rem;
+  transition: 1s ease;
+  z-index: 5;
+}
+#wrapper #firstSection #observerAR.show h1 {
+  left: 22rem;
+  top: 2rem;
+}
+#wrapper #firstSection #observerXR h1 {
+  font-size: 3rem;
+  position: absolute;
+  color: #ffffff;
+  right: 45rem;
+  top: 8rem;
+  transition: 1s ease;
+  z-index: 5;
+}
+#wrapper #firstSection #observerXR.show h1 {
+  right: 22rem;
+  top: 2rem;
+}
+#wrapper #firstSection #observerVR h1 {
+  font-size: 3rem;
+  position: absolute;
+  color: #ffffff;
+  bottom: 18rem;
+  left: 45rem;
+  transition: 1s ease;
+  z-index: 5;
+}
+#wrapper #firstSection #observerVR.show h1 {
+  bottom: 0;
+}
+#wrapper #firstSection p {
+  position: absolute;
+  font-size: 1.8rem;
+  opacity: 0.5;
+}
+#wrapper #firstSection .cult {
+  left: 17rem;
+}
+#wrapper #firstSection .art {
+  left: 30rem;
+  top: 7.5rem;
+}
+#wrapper #firstSection .heal {
+  right: 13rem;
+  top: 2rem;
+}
+#wrapper #firstSection .crea {
+  left: 8.75rem;
+  top: 16.25rem;
+}
+#wrapper #firstSection .tech {
+  top: -16rem;
+}
+#wrapper #firstSection .si {
+  right: 29rem;
+}
+#wrapper #firstSection .her {
+  right: 22rem;
+  top: 15rem;
+}
+#wrapper #firstSection .yellow {
+  color: #EFFF86;
+}
+#wrapper #firstSection .green {
+  color: #B4F8C8;
+}
+#wrapper #firstSection .pink {
+  color: #EED6D6;
+}
+#wrapper {
+  /*---------------------------- Second ------------------------------------*/
+}
+#wrapper #secondSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  margin-bottom: 18rem;
+}
+#wrapper #secondSection #one {
+  width: 32.5rem;
+}
+#wrapper #secondSection #two {
+  width: 38rem;
+  border: 1px solid #00E0FF;
+  box-shadow: -3px 5px 40px #00E0FF;
+}
+#wrapper #secondSection p {
+  position: absolute;
+  font-size: 4rem;
+  margin-top: 10px;
+}
+#wrapper {
+  /*---------------------------- Third ------------------------------------*/
+}
+#wrapper #thirdSection {
+  flex-direction: column;
+}
+#wrapper #thirdSection .projects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: 15rem;
+  margin-bottom: 20rem;
+}
+#wrapper #thirdSection {
+  /*-------------- CIIIC ----------------- */
+}
+#wrapper #thirdSection .CIIIC .cardFaceFront::before {
+  background-image: url("src/CIICImg.png");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .CIIIC #logoCIIIC {
+  background-color: #ffffff;
+  border-radius: 10px;
+  width: 15.6rem;
+}
+#wrapper #thirdSection .CIIIC #descr1 {
+  font-size: 1.2rem;
+}
+#wrapper #thirdSection {
+  /*-------------- LAUT ----------------- */
+}
+#wrapper #thirdSection .laut .cardFaceFront::before {
+  background-image: url("src/LAUTImg.png");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .laut #logoLaut {
+  background-color: #ffffff;
+  border-radius: 10px;
+  opacity: 1;
+  width: 15.6rem;
+  height: 6.8rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Essence of Presence ----------------- */
+}
+#wrapper #thirdSection .EOP .cardFaceFront::before {
+  background-image: url("src/essenceOfPresenceImg.png");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .EOP a {
+  bottom: 4rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Olifantenpad ----------------- */
+}
+#wrapper #thirdSection .olif .cardFaceFront::before {
+  background-image: url("src/olifantedPadImg.png");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .olif #descr2 {
+  font-size: 1rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Wavy XR ----------------- */
+}
+#wrapper #thirdSection .wavy .cardFaceFront::before {
+  background-image: url("src/wavyXRImg.jpg");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .wavy #descr3 {
+  font-size: 0.78rem;
+}
+#wrapper #thirdSection .wavy a {
+  bottom: 1.5rem;
+  padding: 0.1rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Stap terug in de tijd ----------------- */
+}
+#wrapper #thirdSection .terugTijd .cardFaceFront::before {
+  background-image: url("src/stapTerugInDeTijdARPortalImg.jpg");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .terugTijd #descr4 {
+  font-size: 1.2rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Traces ----------------- */
+}
+#wrapper #thirdSection .traces .cardFaceFront::before {
+  background-image: url("src/tracesImg.jpg");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .traces a {
+  bottom: 1.1rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Portal ----------------- */
+}
+#wrapper #thirdSection .portal .cardFaceFront::before {
+  background-image: url("src/portalEindhovenImg.jpg");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .portal #descr5 {
+  font-size: 1.1rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Tell me tree ----------------- */
+}
+#wrapper #thirdSection .tmt .cardFaceFront::before {
+  background-image: url("src/tellMeTreeImg.jpg");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .tmt #descr9 {
+  font-size: 1.2rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Interupsy EDU ----------------- */
+}
+#wrapper #thirdSection .edu .cardFaceFront::before {
+  background-image: url("src/interupsyEduImg.jpg");
+  background-size: cover;
+  content: "";
+  position: absolute;
+  opacity: 0.6;
+  inset: 0;
+}
+#wrapper #thirdSection .edu #descr10 {
+  font-size: 1.2rem;
+}
+#wrapper #thirdSection .edu {
+  margin-bottom: 30rem;
+}
+#wrapper #thirdSection {
+  /*-------------- Classes ----------------- */
+}
+#wrapper #thirdSection .centerTxt {
+  text-align: center;
+}
+#wrapper #thirdSection .link {
+  text-decoration: none;
+  display: inline-block;
+  color: #00E0FF;
+}
+#wrapper #thirdSection .link::after {
+  width: 20%;
+  display: block;
+  content: "";
+  height: 1px;
+  background-color: #00E0FF;
+  transition: width 0.5s ease-in-out;
+}
+#wrapper #thirdSection .link:hover::after {
+  width: 100%;
+}
+#wrapper #thirdSection .linkBtn {
+  text-decoration: none;
+  text-align: center;
+  color: #ffffff;
+  width: 7.9rem;
+  padding: 0.5rem;
+  position: absolute;
+  border-radius: 15px;
+  border: 1px solid #00E0FF;
+  background-color: transparent;
+  margin-left: 35%;
+  transition: color 1s;
+}
+#wrapper #thirdSection .linkBtn:hover {
+  color: #00E0FF;
+  cursor: pointer;
+}
+#wrapper #thirdSection h1 {
+  color: #B4F8C8;
+}
+#wrapper #thirdSection {
+  /*-------------- Card ----------------- */
+}
+#wrapper #thirdSection .card {
+  margin: 10px;
+  width: 29rem;
+  height: 41rem;
+  perspective: 700px;
+  z-index: 2;
+}
+#wrapper #thirdSection .cursorImg {
+  position: absolute;
+  margin-top: 60%;
+  margin-left: 45%;
+  width: 3.1rem;
+  display: none;
+  z-index: 5;
+}
+#wrapper #thirdSection .cardInner {
+  width: 100%;
+  height: 100%;
+  transition: transform 1s;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  position: relative;
+}
+#wrapper #thirdSection .cardInner.is-flipped {
+  transform: rotateY(180deg);
+}
+#wrapper #thirdSection .cardFace {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 2px solid #B4F8C8;
+}
+#wrapper #thirdSection .cardFaceFront:hover .cursorImg {
+  display: inline;
+}
+#wrapper #thirdSection .cardFaceFront:hover .cardImg {
+  opacity: 0.2;
+}
+#wrapper #thirdSection .cardImg {
+  width: 20.4rem;
+  display: flex;
+  justify-self: center;
+  margin: 9.3rem auto 0;
+  position: absolute;
+  transition: opacity 1s; /*The transiton for the hover*/
+}
+#wrapper #thirdSection .p {
+  color: #ffffff;
+  margin-left: 10px;
+  position: absolute;
+}
+#wrapper #thirdSection .cardFaceBack {
+  background-color: #000;
+  transform: rotateY(180deg);
+}
+#wrapper #thirdSection .cardContent {
+  width: 100%;
+  height: 100%;
+  color: #D9D9D9;
+}
+#wrapper #thirdSection .cardContent img {
+  width: 1.6rem;
+  margin: 10px 0 0 5px;
+  opacity: 0.5;
+}
+#wrapper #thirdSection .cardContent p {
+  width: 24rem;
+  height: 25rem;
+  justify-self: center;
+  font-size: 1rem;
+}
+#wrapper {
+  /*---------------------------- Fourth Section ------------------------------------*/
+}
+#wrapper #fourthSection {
+  margin-bottom: 20rem;
+}
+#wrapper #fourthSection h1 {
+  text-align: center;
+}
+#wrapper #fourthSection .swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+#wrapper #fourthSection .swiper .swiper-wrapper .swiper-slide {
+  display: flex;
+  background: #ffffff;
+  opacity: 0.6;
+  border-radius: 15px;
+  border: 1px solid #4e4e4e;
+}
+#wrapper #fourthSection .swiper-top {
+  border-top: 1px solid #B4F8C8;
+  padding-top: 2rem;
+}
+#wrapper #fourthSection .swiper-bottom {
+  margin-top: 3rem;
+  border-bottom: 1px solid #B4F8C8;
+  padding-bottom: 2rem;
+}
+#wrapper {
+  /*---------------------------- Fifth Section ------------------------------------*/
+}
+#wrapper #fifthSection h1 {
+  text-align: center;
+  text-decoration: underline 2px #00E0FF;
+  margin-bottom: 20%;
+  color: #ffffff;
+  transition: color 0.5s ease-in-out;
+}
+#wrapper #fifthSection h1:hover {
+  color: #00E0FF;
+}
+
+/*---------------------------- Contact Form ------------------------------------*/
+.contactContainer .contactBtn {
+  position: fixed;
+  padding: 12px 20px;
+  background: transparent;
+  color: white;
+  border-radius: 8px;
+  border: 2px solid deepskyblue;
+  cursor: pointer;
+  font-size: 16px;
+  right: 1rem;
+  bottom: 1rem;
+}
+.contactContainer .overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+.contactContainer .overlay.active {
+  display: flex;
+}
+.contactContainer .overlay .formContainer {
+  background: black;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #B4F8C8;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.contactContainer .overlay .formContainer h2 {
+  margin-bottom: 16px;
+  color: #ffffff;
+}
+.contactContainer .overlay .formContainer input,
+.contactContainer .overlay .formContainer textarea {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.contactContainer .overlay .formContainer textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.contactContainer .overlay .formContainer .formBtns {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.contactContainer .overlay .formContainer .formBtns .submitBtn {
+  background: transparent;
+  color: white;
+  border: 1px solid #16a34a;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.5s ease-in-out;
+  flex: 1;
+}
+.contactContainer .overlay .formContainer .formBtns .submitBtn:hover {
+  background-color: #16a34a;
+}
+.contactContainer .overlay .formContainer .formBtns .closeBtn {
+  background: transparent;
+  color: white;
+  border: 1px solid #dc2626;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.5s ease-in-out;
+  flex: 0.5;
+}
+.contactContainer .overlay .formContainer .formBtns .closeBtn:hover {
+  background-color: #dc2626;
+}
+
+/*---------------------------- Background Decor ------------------------------------*/
+.backgroundDecor {
+  z-index: -1;
+}
+.backgroundDecor .decor {
+  display: block;
+  opacity: 0.34;
+  position: absolute;
+  pointer-events: none;
+}
+.backgroundDecor .decor-big {
+  width: 35rem;
+  border-radius: 150px;
+  rotate: 37deg;
+}
+.backgroundDecor .decor-medium {
+  width: 21rem;
+  border-radius: 94px;
+  rotate: -135deg;
+}
+.backgroundDecor .decor-small {
+  width: 6rem;
+  border-radius: 14px;
+  rotate: 140deg;
+}
+.backgroundDecor .divs {
+  position: absolute;
+}
+.backgroundDecor .div1 {
+  top: 370%;
+  right: 18%;
+}
+.backgroundDecor .div2 {
+  top: 590%;
+  left: 10%;
+}
+.backgroundDecor .div3 {
+  top: 490%;
+  left: -18%;
+}
+.backgroundDecor .div4 {
+  top: 730%;
+  left: 40%;
+}
+.backgroundDecor .div5 {
+  top: 750%;
+  right: 16%;
+}
+.backgroundDecor .div7 {
+  top: 980%;
+  right: 20%;
+}
+.backgroundDecor .div8 {
+  top: 900%;
+  left: -5%;
+}
+.backgroundDecor .div9 {
+  top: 1100%;
+  left: 40%;
+}
+.backgroundDecor .div10 {
+  top: 1010%;
+  right: 20%;
+}
+.backgroundDecor .div11 {
+  top: 1500%;
+  right: 45%;
+}
+.backgroundDecor .div12 {
+  top: 1200%;
+  left: -9%;
+}
+.backgroundDecor .div13 {
+  top: 1670%;
+  left: 30%;
+}
+.backgroundDecor .div14 {
+  top: 1500%;
+  right: 20%;
+}
+.backgroundDecor .div15 {
+  top: 1710%;
+  left: 5%;
+  z-index: -1;
+}
+.backgroundDecor .div16 {
+  top: 2060%;
+  left: 60%;
+}
+.backgroundDecor .div17 {
+  top: 1855%;
+  left: -5%;
+}
+.backgroundDecor .div19 {
+  top: 2440%;
+  left: 34%;
+}
+
+/*---------------------------- Footer ------------------------------------*/
+footer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100rem;
+}
+footer #background {
+  position: absolute;
+  background-image: url("src/footerBgImg.png");
+  background-size: cover;
+  inset: 0;
+  opacity: 0.3;
+  z-index: -1;
+}
+footer #footerContent {
+  margin-top: 5rem;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  max-width: 68rem;
+  width: 100%;
+  padding: 3rem 40rem;
+  z-index: 1;
+}
+footer #footerContent .leftSide {
+  margin-left: 2rem;
+}
+footer #footerContent .leftSide a {
+  text-decoration: none;
+  color: #ffffff;
+}
+footer #footerContent .leftSide h2 {
+  text-decoration: underline 1.5px #00E0FF;
+  transition: color 1s;
+  margin-bottom: 2rem;
+}
+footer #footerContent .leftSide h2:hover {
+  color: #00E0FF;
+}
+footer #footerContent .leftSide p {
+  font-size: 0.8rem;
+  margin-top: -1.5rem;
+  color: #a3a3a3;
+}
+footer #footerContent .rightSide {
+  margin-left: auto;
+  margin-right: 5rem;
+}
+footer #footerContent .rightSide a {
+  text-decoration: underline 1.5px #00E0FF;
+  color: #ffffff;
+  transition: color 1s;
+}
+footer #footerContent .rightSide a:hover {
+  color: #00E0FF;
+}
+footer #copy {
+  width: 100%;
+  position: relative;
+  margin-left: 2rem;
+  z-index: 1;
+}
+footer #credit {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  margin-left: 2rem;
+  top: -1.7rem;
+}
+
+@keyframes up-down {
+  0% {
+    transform: translateY(3px);
+  }
+  50% {
+    transform: translateY(30px);
+  }
+  100% {
+    transform: translateY(3px);
+  }
+}
+@keyframes lineAnimation {
+  from {
+    width: 0;
+  }
+  to {
+    width: 41.5rem;
+  }
+}
+@keyframes arrowAnimation {
+  from {
+    margin-top: 0;
+  }
+  to {
+    margin-top: 21%;
+  }
+}
+/*---------------------------- @Media ------------------------------------*/
+@media (max-width: 1024px) {
+  #wrapper .header #headerContent {
+    justify-content: center;
+    margin-bottom: 40rem;
+  }
+  #wrapper .header #headerContent h2 {
+    margin-top: -6%;
+  }
+  #wrapper #arrowAnimation #arrow {
+    top: 6.8rem;
+    margin-left: -5px;
+  }
+  #wrapper #firstSection #observerAR h1 {
+    left: 28rem;
+    top: 6rem;
+  }
+  #wrapper #firstSection #observerAR.show h1 {
+    left: 9rem;
+  }
+  #wrapper #firstSection #observerXR h1 {
+    right: 28rem;
+    top: 6rem;
+  }
+  #wrapper #firstSection #observerXR.show h1 {
+    right: 12rem;
+  }
+  #wrapper #firstSection #observerVR h1 {
+    left: 30rem;
+    top: 6rem;
+  }
+  #wrapper #firstSection #observerVR.show h1 {
+    top: 22rem;
+  }
+  #wrapper #firstSection .cult {
+    left: 15rem;
+  }
+  #wrapper #firstSection .art {
+    left: 23rem;
+    top: 11rem;
+  }
+  #wrapper #firstSection .heal {
+    right: 11rem;
+  }
+  #wrapper #firstSection .crea {
+    left: 6rem;
+  }
+  #wrapper #firstSection .si {
+    right: 20rem;
+  }
+  #wrapper #firstSection .her {
+    right: 19rem;
+  }
+  #wrapper #thirdSection .projects {
+    gap: 8rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  #wrapper #thirdSection .EOP a {
+    bottom: 3rem;
+    right: 10rem;
+  }
+  #wrapper #thirdSection .olif #descr2 {
+    font-size: 1.2rem;
+  }
+  #wrapper #thirdSection .olif a {
+    bottom: 6rem;
+    right: 10rem;
+  }
+  #wrapper #thirdSection .terugTijd a {
+    right: 9rem;
+  }
+  #wrapper #thirdSection .traces a {
+    bottom: 1rem;
+    right: 10rem;
+  }
+  #wrapper #thirdSection .edu #descr10 {
+    font-size: 1.4rem;
+  }
+  .backgroundDecor .div22 {
+    display: none;
+  }
+  .backgroundDecor .div21 {
+    display: none;
+  }
+  .backgroundDecor .div20 {
+    display: none;
+  }
+  .backgroundDecor .div19 {
+    display: none;
+  }
+  .backgroundDecor .div18 {
+    display: none;
+  }
+  .backgroundDecor .div17 {
+    display: none;
+  }
+  .backgroundDecor .div16 {
+    top: 1970%;
+  }
+}
+@media (max-width: 768px) {
+  #wrapper .header .header-img {
+    justify-content: center;
+  }
+  #wrapper .header .header-img img {
+    width: 30rem;
+    height: 30rem;
+    border-radius: 150px;
+  }
+  #wrapper .header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #wrapper .header #headerContent {
+    justify-content: center;
+    margin-bottom: 10rem;
+  }
+  #wrapper .header #headerContent h2 {
+    justify-content: center;
+    margin-top: -4rem;
+  }
+  #wrapper #arrowAnimation {
+    position: absolute;
+  }
+  #wrapper #arrowAnimation #arrow {
+    width: 0.6rem;
+    height: 0.6rem;
+    animation-name: none;
+    top: 5.6rem;
+  }
+  #wrapper #arrowAnimation #line {
+    height: 0.4rem;
+    width: 20rem;
+    top: -4rem;
+    animation-name: none;
+  }
+  #wrapper #firstSection #vrHeadset {
+    width: 10rem;
+  }
+  #wrapper #firstSection #hologram {
+    width: 18rem;
+    top: 7.1rem;
+  }
+  #wrapper #firstSection #observerAR h1 {
+    transition: none;
+  }
+  #wrapper #firstSection #observerAR.show h1 {
+    left: 10%;
+  }
+  #wrapper #firstSection #observerXR h1 {
+    transition: none;
+  }
+  #wrapper #firstSection #observerXR.show h1 {
+    right: 10%;
+  }
+  #wrapper #firstSection #observerVR h1 {
+    transition: none;
+  }
+  #wrapper #firstSection #observerVR.show h1 {
+    left: 48%;
+    bottom: 0;
+  }
+  #wrapper #firstSection .cult {
+    left: 11rem;
+    top: -5rem;
+  }
+  #wrapper #firstSection .art {
+    left: 11rem;
+    top: 1rem;
+  }
+  #wrapper #firstSection .heal {
+    right: 11rem;
+    top: 1rem;
+  }
+  #wrapper #firstSection .crea {
+    left: 2rem;
+    top: 5rem;
+  }
+  #wrapper #firstSection .tech {
+    left: -4rem;
+    top: -17rem;
+  }
+  #wrapper #firstSection .si {
+    right: 11rem;
+    top: -5rem;
+  }
+  #wrapper #firstSection .her {
+    top: 5rem;
+    right: 2rem;
+  }
+  #wrapper #secondSection #one {
+    width: 25rem;
+  }
+  #wrapper #secondSection #two {
+    width: 28rem;
+  }
+  #wrapper #secondSection p {
+    font-size: 3rem;
+  }
+  #wrapper #thirdSection .projects {
+    gap: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  #wrapper #thirdSection .card {
+    width: 30rem;
+    height: 35rem;
+  }
+  #wrapper #thirdSection .card .cursorImg {
+    display: inline;
+    top: 4rem;
+  }
+  #wrapper #thirdSection .card .cardContent p {
+    width: 15rem;
+    height: 16rem;
+    font-size: 1rem;
+  }
+  #wrapper #thirdSection .CIIIC #logoCIIIC {
+    width: 14rem;
+  }
+  #wrapper #thirdSection .CIIIC #descr1 {
+    font-size: 1rem;
+  }
+  #wrapper #thirdSection .CIIIC a {
+    bottom: 5rem;
+    right: 7rem;
+  }
+  #wrapper #thirdSection .laut #logoLaut {
+    width: 10rem;
+    height: 4rem;
+  }
+  #wrapper #thirdSection .laut .cardContent p {
+    font-size: 0.9rem;
+  }
+  #wrapper #thirdSection .laut a {
+    bottom: 3rem;
+    right: 7rem;
+  }
+  #wrapper #thirdSection .EOP .cardContent p {
+    font-size: 0.82rem;
+  }
+  #wrapper #thirdSection .EOP a {
+    bottom: 1rem;
+    right: 8rem;
+  }
+  #wrapper #thirdSection .olif a {
+    bottom: 3rem;
+    right: 9rem;
+  }
+  #wrapper #thirdSection .wavy #descr3 {
+    font-size: 0.65rem;
+    width: 80%;
+  }
+  #wrapper #thirdSection .wavy a {
+    right: 8rem;
+    width: 10rem;
+    bottom: 3rem;
+  }
+  #wrapper #thirdSection .terugTijd #descr4 {
+    font-size: 1rem;
+  }
+  #wrapper #thirdSection .terugTijd a {
+    bottom: 4rem;
+    right: 7rem;
+  }
+  #wrapper #thirdSection .traces .cardContent p {
+    font-size: 0.7rem;
+  }
+  #wrapper #thirdSection .traces a {
+    bottom: 2rem;
+    right: 7rem;
+  }
+  #wrapper #thirdSection .portal #descr5 {
+    font-size: 1rem;
+  }
+  #wrapper #thirdSection .portal a {
+    bottom: 3rem;
+    right: 8rem;
+  }
+  #wrapper #thirdSection .tmt .card {
+    width: 23rem;
+  }
+  #wrapper #thirdSection .tmt #descr9 {
+    font-size: 1.1rem;
+  }
+  #wrapper #thirdSection .tmt a {
+    bottom: 4rem;
+    right: 8rem;
+  }
+  #wrapper #thirdSection .edu .card {
+    width: 23rem;
+  }
+  #wrapper #thirdSection .edu a {
+    bottom: 5rem;
+    right: 8rem;
+  }
+  .backgroundDecor .div22 {
+    display: none;
+  }
+  .backgroundDecor .div21 {
+    display: none;
+  }
+  .backgroundDecor .div20 {
+    display: none;
+  }
+  .backgroundDecor .div19 {
+    display: none;
+  }
+  .backgroundDecor .div18 {
+    display: none;
+  }
+}
+@media (max-width: 550px) {
+  #wrapper #firstSection p {
+    font-size: 1.3rem;
+  }
+  #wrapper #firstSection .cult {
+    left: 9rem;
+    top: -5rem;
+  }
+  #wrapper #firstSection .art {
+    left: 9rem;
+    top: -1rem;
+  }
+  #wrapper #firstSection .heal {
+    right: 9rem;
+    top: -1rem;
+  }
+  #wrapper #firstSection .crea {
+    left: 2rem;
+    top: 3rem;
+  }
+  #wrapper #firstSection .tech {
+    left: -4rem;
+    top: -15rem;
+  }
+  #wrapper #firstSection .si {
+    right: 9rem;
+    top: -6rem;
+  }
+  #wrapper #firstSection .her {
+    top: 3rem;
+    right: 2rem;
+  }
+  #wrapper #secondSection #one {
+    width: 23rem;
+  }
+  #wrapper #secondSection #two {
+    width: 26rem;
+  }
+  #wrapper #secondSection p {
+    font-size: 2rem;
+  }
+  #wrapper #thirdSection h1 {
+    font-size: 1.2rem;
+  }
+  #wrapper #thirdSection .card {
+    width: 20rem;
+    height: 28rem;
+  }
+  #wrapper #thirdSection .card .cardContent p {
+    font-size: 0.7rem;
+    width: 75%;
+  }
+  #wrapper #thirdSection .CIIIC #logoCIIIC {
+    width: 8rem;
+  }
+  #wrapper #thirdSection .CIIIC #descr1 {
+    font-size: 0.8rem;
+  }
+  #wrapper #thirdSection .CIIIC a {
+    bottom: 3rem;
+    right: 4rem;
+  }
+  #wrapper #thirdSection .laut #logoLaut {
+    width: 8rem;
+    height: 3rem;
+  }
+  #wrapper #thirdSection .laut a {
+    bottom: 2rem;
+    right: 5rem;
+  }
+  #wrapper #thirdSection .EOP .cardContent p {
+    font-size: 0.69rem;
+    width: 85%;
+  }
+  #wrapper #thirdSection .EOP a {
+    bottom: 2rem;
+    right: 5rem;
+  }
+  #wrapper #thirdSection .olif #descr2 {
+    font-size: 0.84rem;
+  }
+  #wrapper #thirdSection .olif a {
+    bottom: 1rem;
+    right: 5rem;
+  }
+  #wrapper #thirdSection .wavy #descr3 {
+    font-size: 0.55rem;
+    width: 95%;
+    height: 90%;
+  }
+  #wrapper #thirdSection .wavy a {
+    right: 4rem;
+    width: 10rem;
+    bottom: 1rem;
+  }
+  #wrapper #thirdSection .terugTijd #descr4 {
+    font-size: 0.8rem;
+  }
+  #wrapper #thirdSection .terugTijd a {
+    bottom: 2rem;
+    right: 4rem;
+  }
+  #wrapper #thirdSection .traces .cardContent p {
+    font-size: 0.55rem;
+  }
+  #wrapper #thirdSection .traces a {
+    bottom: 1rem;
+    right: 4rem;
+  }
+  #wrapper #thirdSection .portal #descr5 {
+    font-size: 0.8rem;
+  }
+  #wrapper #thirdSection .portal a {
+    bottom: 2rem;
+    right: 4rem;
+  }
+  #wrapper #thirdSection .tmt .card {
+    width: 19rem;
+  }
+  #wrapper #thirdSection .tmt #descr9 {
+    font-size: 1rem;
+  }
+  #wrapper #thirdSection .tmt a {
+    bottom: 2rem;
+    right: 6rem;
+  }
+  #wrapper #thirdSection .edu .card {
+    width: 19rem;
+  }
+  #wrapper #thirdSection .edu #descr10 {
+    font-size: 1.1rem;
+  }
+  #wrapper #thirdSection .edu a {
+    bottom: 2rem;
+    right: 6rem;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

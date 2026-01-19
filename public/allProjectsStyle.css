@@ -1,0 +1,159 @@
+body {
+  background-color: #000;
+  font-family: poppins, sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+header {
+  margin-top: 5rem;
+}
+header p {
+  color: #5c5c5c;
+  text-align: center;
+  letter-spacing: 0.1rem;
+}
+header a {
+  width: 100px;
+  height: 20rem;
+  padding: 0.9rem 2rem 0.5rem 2rem;
+  margin-left: 2rem;
+  border-radius: 20px;
+  border: 1px solid #00E0FF;
+  cursor: pointer;
+  text-decoration: none;
+}
+header a span {
+  font-size: 2.1rem;
+  color: #ffffff;
+  transition: color 0.5s ease-in-out;
+}
+header a:hover {
+  border: 2px solid #00E0FF;
+}
+header a:hover span {
+  color: #00E0FF;
+}
+header h1 {
+  text-align: center;
+  margin-bottom: -5px;
+  font-size: 50px;
+  letter-spacing: 3px;
+  color: #B4F8C8;
+}
+header #arrowIcon {
+  display: table;
+  margin: 0 auto;
+  font-size: 50px;
+  color: #ffffff;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 9rem;
+  z-index: 1;
+}
+main #projects-container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+main #projects-container .project-rows {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 1rem;
+}
+main #projects-container .project-rows .projects-item p {
+  color: #00E0FF;
+  margin: 0;
+  justify-self: left;
+  font-size: 1.1rem;
+}
+main #projects-container .filter-btns {
+  justify-self: center;
+  margin-bottom: 8rem;
+  text-decoration: line-through 1px solid #00E0FF;
+}
+main #projects-container .filter-btns .filter-btn {
+  background-color: transparent;
+  border: 1px solid #00E0FF;
+  color: #fff;
+  border-radius: 15px;
+  padding: 6px 20px;
+  margin: 0 0.3rem;
+  justify-content: space-between;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.1s ease-in-out;
+}
+main #projects-container .filter-btns .filter-btn:hover {
+  background-color: #93f1ff;
+}
+main #projects-container .filter-btns .filter-btn.active {
+  background-color: #00E0FF;
+}
+main .project {
+  width: 100%;
+  max-width: 20rem;
+  border-radius: 15px;
+  border: 1px solid #00E0FF;
+  aspect-ratio: 16/16;
+  opacity: 0.9;
+  transition: transform 0.5s ease-in-out;
+  object-fit: cover;
+}
+main .project:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+#backgroundDecor .top {
+  top: 15rem;
+  right: 10rem;
+  z-index: -1;
+}
+#backgroundDecor .middle {
+  left: 0;
+  top: 80rem;
+  z-index: -1;
+}
+#backgroundDecor .bottom {
+  right: 10rem;
+  top: 130rem;
+  z-index: -1;
+}
+#backgroundDecor .decor-b {
+  width: 35rem;
+  height: 35rem;
+  border-radius: 150px;
+  rotate: 37deg;
+}
+#backgroundDecor .decor-m {
+  width: 21rem;
+  height: 21rem;
+  border-radius: 94px;
+  rotate: -135deg;
+}
+#backgroundDecor .decor-s {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 14px;
+  rotate: 140deg;
+}
+#backgroundDecor .divs {
+  position: absolute;
+}
+#backgroundDecor .decor {
+  display: block;
+  opacity: 0.34;
+  position: absolute;
+  pointer-events: none;
+}
+
+.hidden {
+  display: none;
+}
+
+/*# sourceMappingURL=allProjectsStyle.css.map */
